@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <img src="oblako.png" alt="облако" width="350" height="200">
+                <h6 class="header-text">мега крутой сайт</h6>
+            </div>
+        </header>
+
+        <form id="weather-form">
+            <label for="city-input"> Введите название города:</label>
+            <input type="text" placeholder="Москва" id="city-input">
+            <button type="submit">Получить прогноз погоды</button>
+        </form>
+
+        <div class="map-wrapper">
+            <button id="satellite-btn" class="layer-btn">Спутник</button>
+            <div class="layer-btns">
+                <button class="layer-btn" data-layer="precipitation_new">осадки</button>
+                <button class="layer-btn" data-layer="pressure_new">давление</button>
+                <button class="layer-btn" data-layer="wind_new">ветер</button>
+                <button class="layer-btn" data-layer="temp_new">температура</button>
+                <button class="layer-btn" data-layer="clouds_new">облачность</button>
+            </div>
+                    <div id="map" class="map" style="height: 300px; ">
+
+        </div>
+        </div>
+
+        <div id="result">
+
+        </div>
+        <div id="forecast">
+
+        </div>
+
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+
+
+
+</body>
+
+</html>
